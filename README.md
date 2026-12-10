@@ -1,5 +1,7 @@
 # Cloudflare OIDC proxy
 
+**REPOSITORY ARCHIVED:** I am no longer using this project myself and the userbase seem nonexistent, so there is no need to delay the inevitable.
+
 This Node.js project serves as an OpenID Connect (OIDC) provider and is designed to validate users against Cloudflare Access cookies. The OIDC provider allows you to use Cloudflare Access for authentication and authorization in your application, making it easy to secure your resources and services.
 
 ## Getting Started
